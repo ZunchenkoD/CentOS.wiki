@@ -32,7 +32,7 @@ systemctl reload firewalld
 Let's create a sample page to make sure the server is working. To do this, issue the command:
 echo <h2>"Welcome to <a href="https://github.com/ZunchenkoD/CentOS/wiki/" target=blank>install a full LAMP stack on CentOS 8</a></h2>" > /var/www/html/index.html
 
-How to install the database
+**# How to install the database**
 Now it's time to install the database. I'm going to opt for MariaDB. To install this database, issue the command:
 
 sudo yum install mariadb-server mariadb -y
@@ -53,7 +53,7 @@ You will be prompted to type the current admin user password. Since there is non
 
 * Reload privilege tables now?
 
-How to install PHP
+**# How to install PHP**
 To install PHP and a few necessary modules, issue the command:
 
 sudo yum install php php-fpm php-mysqlnd php-opcache php-gd php-xml php-mbstring -y
