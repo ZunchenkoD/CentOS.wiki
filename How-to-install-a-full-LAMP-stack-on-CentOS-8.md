@@ -26,6 +26,7 @@ To allow traffic in on port 80, su to the root user and issue the command:
 firewall-cmd --permanent --zone=public --add-service=http
 
 _You might want to also allow HTTPS traffic in on port 443 with the command:_
+
 firewall-cmd --permanent --zone=public --add-service=https
 
 Reload the firewall with the command:
@@ -33,7 +34,8 @@ Reload the firewall with the command:
 systemctl reload firewalld
 
 Let's create a sample page to make sure the server is working. To do this, issue the command:
-echo <h2>"Welcome to <a href="https://github.com/ZunchenkoD/CentOS/wiki/" target=blank>install a full LAMP stack on CentOS 8</a></h2>" > /var/www/html/index.html
+
+`echo <h2>"Welcome to <a href="https://github.com/ZunchenkoD/CentOS/wiki/" target=blank>install a full LAMP stack on CentOS 8</a></h2>" > /var/www/html/index.html`
 
 **# How to install the database**
 
